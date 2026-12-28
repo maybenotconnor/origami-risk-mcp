@@ -1,0 +1,31 @@
+[project]
+name = "origami-risk-mcp"
+version = "0.1.0"
+description = "Read-only MCP server for Origami Risk. Unofficial; not affiliated with Origami Risk."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=4.2.11,<5",
+    "httpx2>=2.18.3",
+    "openpyxl>=3.1.5",
+    "pypdf[crypto]>=7.4.2",
+    "python-docx>=1.2.0",
+]
+
+[project.scripts]
+origami-risk-mcp = "origami_risk_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[dependency-groups]
+dev = [
+    "fpdf2>=2.9.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
