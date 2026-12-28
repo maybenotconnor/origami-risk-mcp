@@ -158,4 +158,8 @@ uv run pytest
 
 The tests use the fake Origami API and a stand-in SSO provider, so they need no accounts.
 
-The license and final name are not decided yet.
+The final name is not decided yet.
+
+## License
+
+[MIT](LICENSE)
